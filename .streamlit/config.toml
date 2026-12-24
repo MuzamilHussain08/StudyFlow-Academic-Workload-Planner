@@ -1,0 +1,34 @@
+[server]
+address = "localhost"
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+base = "light"
+primaryColor = "#0E8078"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17263F"
+linkColor = "#2F62A3"
+borderColor = "#DCE3EC"
+showWidgetBorder = true
+baseRadius = "8px"
+font = "StudyFlow Sans, Segoe UI, sans-serif"
+
+[[theme.fontFaces]]
+family = "StudyFlow Sans"
+url = "app/static/InstrumentSans.woff2"
+weight = "400 700"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#152742"
+secondaryBackgroundColor = "#22385A"
+textColor = "#DCE6F3"
+borderColor = "#2B4469"

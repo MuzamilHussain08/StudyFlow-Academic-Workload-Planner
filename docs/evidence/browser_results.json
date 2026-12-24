@@ -1,0 +1,91 @@
+{
+  "run_at": "2026-12-24T15:20:07.018Z",
+  "browser": "Chromium 159.0.8154.112",
+  "page_errors": [],
+  "results": [
+    {
+      "id": "E2E-01",
+      "what": "A protected page cannot be opened by address without logging in",
+      "status": "Pass",
+      "actual": "Tasks, Analytics and Schedule addresses all show the login form"
+    },
+    {
+      "id": "E2E-02",
+      "what": "Register a new account in the browser",
+      "status": "Pass",
+      "actual": "Account created message shown on the login page"
+    },
+    {
+      "id": "E2E-03",
+      "what": "A wrong password is refused, the right one opens the dashboard",
+      "status": "Pass",
+      "actual": "Wrong password refused, then dashboard opened"
+    },
+    {
+      "id": "E2E-04",
+      "what": "A new account is empty and can add its first course",
+      "status": "Pass",
+      "actual": "No other data visible, course CSC3109 added"
+    },
+    {
+      "id": "E2E-05",
+      "what": "Add two tasks, the second needing the first",
+      "status": "Pass",
+      "actual": "Both tasks listed, the second shows that it is waiting for the first"
+    },
+    {
+      "id": "E2E-06",
+      "what": "The dependent task cannot be completed first",
+      "status": "Pass",
+      "actual": "Complete the prerequisites first: “Write the SRS”."
+    },
+    {
+      "id": "E2E-07",
+      "what": "Complete the prerequisite, then the dependent task",
+      "status": "Pass",
+      "actual": "Both tasks completed in the right order"
+    },
+    {
+      "id": "E2E-08",
+      "what": "Edit and delete a task",
+      "status": "Pass",
+      "actual": "Title changed, then one task removed"
+    },
+    {
+      "id": "E2E-09",
+      "what": "Logging out returns to the login page and removes the pages",
+      "status": "Pass",
+      "actual": "Login page shown, Tasks address no longer opens"
+    },
+    {
+      "id": "E2E-10",
+      "what": "Demo user 1 sees only their own courses and tasks",
+      "status": "Pass",
+      "actual": "7 courses and 69 tasks, none from the other accounts"
+    },
+    {
+      "id": "E2E-11",
+      "what": "Search and filter the task list",
+      "status": "Pass",
+      "actual": "Search: Showing 1 to 6 of 6 tasks. With status Completed: Showing 1 to 1 of 1 tasks"
+    },
+    {
+      "id": "E2E-12",
+      "what": "Workload, conflicts, study hours and generated schedule",
+      "status": "Pass",
+      "actual": "24 of 24 conflicts, most severe first. Schedule generated"
+    },
+    {
+      "id": "E2E-13",
+      "what": "Changing study hours marks the schedule as out of date",
+      "status": "Pass",
+      "actual": "Warning shown, and gone after regenerating"
+    },
+    {
+      "id": "E2E-14",
+      "what": "Demo user 2 has separate data and sees none of user 1",
+      "status": "Pass",
+      "actual": "52 tasks of their own, and no schedule although user 1 generated one"
+    }
+  ]
+}

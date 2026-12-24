@@ -1,0 +1,7 @@
+{
+  "ENV-01": {
+    "status": "Pass",
+    "actual": "24 December 2026: installed in a new virtual environment, demonstration data created, 284 tests passed, application answered with HTTP 200. Repeated on Python 3.11 with 284 tests passed",
+    "environment": "Linux, Python 3.13.18, Streamlit 1.69.0, Plotly 7.3.0, bcrypt 5.1.0, PyJWT 2.15.1, pytest 9.2.0. The tests were repeated on Python 3.11.18. The Windows commands in the README were not run on Windows"
+  }
+}

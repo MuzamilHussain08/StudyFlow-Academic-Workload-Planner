@@ -1,0 +1,120 @@
+/* StudyFlow styling. Colours and type come first; components follow.
+   Streamlit's own widgets are themed in .streamlit/config.toml. */
+:root {
+  --ink: #17263f;  --muted: #56657b;  --line: #dce3ec;  --card: #ffffff;  --paper: #f5f7fa;
+  --navy: #152742; --blue: #2f62a3;   --teal: #0e8078;
+  --good: #1f7d5c; --good-fill: #2a9d7c; --good-bg: #e4f4ee;
+  --warn: #8a5a00; --warn-fill: #e0a030; --warn-bg: #fcf1dc;
+  --bad: #a93226;  --bad-fill: #c8453b;  --bad-bg: #fbe9e7;
+  --blue-bg: #e6eef8; --grey-bg: #e9edf3;
+}
+
+/* Page frame ------------------------------------------------------------ */
+.block-container { max-width: 1180px; padding-top: 2.6rem; padding-bottom: 4rem; }
+[data-testid="stHeader"] { background: transparent; }
+.sf-title { margin: 0 0 1.4rem; }
+.sf-title h1 { font-size: 1.9rem; font-weight: 650; letter-spacing: -0.015em; padding: 0; margin: 0; }
+.sf-title p { margin: .35rem 0 0; color: var(--muted); max-width: 72ch; }
+.sf-h2 { font-size: 1.12rem; font-weight: 640; margin: 1.2rem 0 0; color: var(--ink); }
+.sf-note { color: var(--muted); font-size: .92rem; max-width: 75ch; }
+.st-key-panel, [class*="st-key-panel_"] {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.15rem 1.3rem;
+}
+[class*="st-key-panel_"] .sf-h2:first-child { margin-top: 0; }
+
+/* Sidebar ---------------------------------------------------------------- */
+[data-testid="stSidebarNav"] a span { font-weight: 500; }
+.sf-user { line-height: 1.45; }
+.sf-user strong { color: #fff; display: block; }
+.sf-user small { color: #aebfd6; display: block; overflow-wrap: anywhere; }
+
+/* Figures ---------------------------------------------------------------- */
+.sf-figures { display: flex; flex-wrap: wrap; background: var(--card); border: 1px solid var(--line);
+  border-radius: 12px; overflow: hidden; }
+.sf-figure { flex: 1 1 128px; padding: .95rem 1.15rem; box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line); }
+.sf-figure span { display: block; color: var(--muted); font-size: .87rem; }
+.sf-figure b { display: block; font-size: 1.6rem; font-weight: 640; line-height: 1.3; }
+.sf-figure small { color: var(--muted); font-size: .82rem; }
+.sf-figure.bad b { color: var(--bad); }
+.sf-figure.good b { color: var(--good); }
+
+/* Load strip: planned work against study hours, one column per day ------- */
+.sf-strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(46px, 1fr); gap: 7px;
+  overflow-x: auto; padding-bottom: 4px; }
+.sf-day { text-align: center; font-size: .82rem; color: var(--muted); }
+.sf-day b { display: block; color: var(--ink); font-size: .92rem; font-weight: 600; }
+.sf-day.today b { color: var(--teal); }
+.sf-tank { position: relative; height: 108px; background: #eef2f7; border-radius: 7px; margin: .35rem 0;
+  overflow: hidden; }
+.sf-tank i { position: absolute; inset: auto 0 0 0; border-radius: 4px 4px 0 0; }
+.sf-tank u { position: absolute; left: 0; right: 0; border-top: 2px dashed var(--ink); opacity: .75; }
+.lv-Safe { background: var(--good-fill); } .lv-Approaching { background: var(--warn-fill); }
+.lv-Overloaded { background: var(--bad-fill); } .lv-Past { background: #b6c1cf; }
+.sf-legend { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; color: var(--muted); font-size: .86rem; margin-top: .7rem; }
+.sf-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: .4rem; }
+.sf-legend u { display: inline-block; width: 18px; border-top: 2px dashed var(--ink); margin: 0 .4rem .22rem 0; text-decoration: none; }
+
+/* Badges ----------------------------------------------------------------- */
+.sf-badge { display: inline-block; padding: .1rem .55rem; border-radius: 6px; font-size: .82rem;
+  font-weight: 600; background: var(--grey-bg); color: #3e4c61; white-space: nowrap; }
+.sf-badge.bad { background: var(--bad-bg); color: var(--bad); }
+.sf-badge.warn { background: var(--warn-bg); color: var(--warn); }
+.sf-badge.good { background: var(--good-bg); color: var(--good); }
+.sf-badge.blue { background: var(--blue-bg); color: var(--blue); }
+
+/* Task rows -------------------------------------------------------------- */
+[class*="st-key-task_"] { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  padding: .8rem 1rem; }
+.sf-task { display: grid; grid-template-columns: 62px 1fr; gap: 1rem; align-items: start; }
+.sf-score { text-align: center; border-radius: 8px; padding: .35rem 0 .3rem; background: var(--grey-bg); color: #3e4c61; }
+.sf-score b { display: block; font-size: 1.22rem; line-height: 1.2; } .sf-score span { font-size: .77rem; font-weight: 600; }
+.sf-score.bad { background: var(--bad-bg); color: var(--bad); } .sf-score.warn { background: var(--warn-bg); color: var(--warn); }
+.sf-score.blue { background: var(--blue-bg); color: var(--blue); }
+.sf-task h4 { font-size: 1.02rem; font-weight: 600; padding: 0; margin: 0 0 .28rem; overflow-wrap: anywhere; }
+.sf-facts { display: flex; flex-wrap: wrap; gap: .3rem .95rem; color: var(--muted); font-size: .89rem; align-items: center; }
+.sf-facts .late { color: var(--bad); font-weight: 600; } .sf-facts .soon { color: var(--warn); font-weight: 600; }
+.sf-wait { font-size: .87rem; margin-top: .3rem; color: var(--warn); }
+
+/* Lists and progress ------------------------------------------------------ */
+.sf-list { display: grid; }
+.sf-item { display: flex; gap: .8rem; align-items: center; padding: .6rem 0; border-top: 1px solid var(--line); }
+.sf-item:first-child { border-top: 0; }
+.sf-item > div { flex: 1; min-width: 0; } .sf-item strong { font-weight: 600; display: block; overflow-wrap: anywhere; }
+.sf-item small { color: var(--muted); font-size: .86rem; }
+.sf-bar { height: 8px; background: #dfeceb; border-radius: 4px; overflow: hidden; margin: .4rem 0 .15rem; }
+.sf-bar i { display: block; height: 100%; background: var(--teal); border-radius: 4px; }
+
+/* Course cards ------------------------------------------------------------ */
+[class*="st-key-course_"] { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.2rem; }
+.sf-course { min-height: 146px; }
+.sf-course h3 { font-size: 1.05rem; font-weight: 620; margin: .4rem 0 .5rem; padding: 0; line-height: 1.35; overflow-wrap: anywhere; }
+
+/* Week plan ---------------------------------------------------------------- */
+.sf-week { display: grid; grid-template-columns: repeat(7, minmax(112px, 1fr)); gap: 7px; overflow-x: auto; padding-bottom: 6px; }
+.sf-col { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .55rem; min-height: 190px; }
+.sf-col.today { border-color: var(--teal); box-shadow: 0 0 0 1px var(--teal); }
+.sf-col.past { opacity: .6; }
+.sf-col > b { font-weight: 620; } .sf-col > small { display: block; color: var(--muted); font-size: .83rem; }
+.sf-block { background: #eaf4f3; border-radius: 7px; padding: .45rem .55rem; margin-top: .45rem; font-size: .85rem; line-height: 1.35; overflow-wrap: anywhere; }
+.sf-block b { display: block; font-weight: 600; } .sf-block span { color: var(--muted); font-size: .8rem; }
+
+/* Conflicts ----------------------------------------------------------------- */
+.sf-conflict { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .85rem 1.05rem; margin-bottom: .6rem; }
+.sf-conflict h4 { font-size: 1rem; font-weight: 600; margin: 0 0 .3rem; padding: 0; display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+.sf-conflict p { margin: .15rem 0; max-width: 90ch; } .sf-conflict small { color: var(--muted); font-size: .87rem; }
+
+/* Sign-in ------------------------------------------------------------------- */
+.sf-intro { background: var(--navy); color: #dce6f3; border-radius: 16px; padding: 2.4rem 2.3rem; min-height: 520px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; }
+.sf-intro img { width: 178px; }
+.sf-intro h1 { color: #fff; font-size: 2.05rem; line-height: 1.2; font-weight: 640; letter-spacing: -.02em; padding: 0; margin: 0 0 .9rem; text-wrap: balance; }
+.sf-intro p { margin: 0; max-width: 44ch; line-height: 1.6; }
+.sf-intro footer { color: #aebfd6; font-size: .88rem; }
+
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (max-width: 700px) {
+  .block-container { padding-left: 1rem; padding-right: 1rem; }
+  .sf-intro { min-height: 0; padding: 1.5rem; } .sf-intro h1 { font-size: 1.5rem; }
+  .sf-task { grid-template-columns: 1fr; } .sf-score { display: flex; gap: .5rem; align-items: baseline; padding: .2rem .6rem; width: fit-content; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
