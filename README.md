@@ -4,11 +4,10 @@
 
 Semester project for CSC3109 Introduction to Software Engineering, Department of Computer Science, SZABIST University, Larkana Campus. Instructor: Abdul Muqtadar.
 
-| Team member | Registration number | GitHub username |
-|---|---|---|
-| [Member 1 name] | [Reg. no.] | [username] |
-| [Member 2 name] | [Reg. no.] | [username] |
-| [Member 3 name] | [Reg. no.] | [username] |
+| Team member |
+| [Muzamil Hussain] | 
+| [Muhammad Awais] |
+| [Abdul Basit] |
 
 ## The client's problem
 
