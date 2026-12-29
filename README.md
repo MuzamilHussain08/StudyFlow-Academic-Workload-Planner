@@ -2,8 +2,7 @@
 
 ![StudyFlow dashboard](docs/screenshots/03_dashboard.png)
 
-Semester project for CSC3109 Introduction to Software Engineering, Department of Computer Science, SZABIST University, Larkana Campus. Instructor: Abdul Muqtadar.
-
+Semester project for CSC3109 Introduction to Software Engineering
 | Team member |
 | [Muzamil Hussain] | 
 | [Muhammad Awais] |
