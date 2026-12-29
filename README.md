@@ -4,9 +4,11 @@
 
 Semester project for CSC3109 Introduction to Software Engineering
 | Team member |
-| [Muzamil Hussain] | 
-| [Muhammad Awais] |
 | [Abdul Basit] |
+| [Muhammad Awais] |
+| [Muzamil Hussain] | 
+
+
 
 ## The client's problem
 
